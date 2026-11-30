@@ -1,4 +1,4 @@
-gti 
+gti
 
 # Introducción a Git y GitHub
 
